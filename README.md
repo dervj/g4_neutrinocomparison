@@ -39,7 +39,7 @@ python3 -m flukageom.convert \
 `--stage stage2` builds everything except the 14 `LATTICE`-placed magnet/IP
 envelopes, if you want to sanity-check the static geometry on its own.
 
-## Why this isn't just `pyg4ometry`
+## Difference with `pyg4ometry`
 
 pyg4ometry can do this whole job (FLUKA parsing + GDML writing) — but its
 compiled CGAL/OpenCASCADE extensions couldn't be made to load in the
