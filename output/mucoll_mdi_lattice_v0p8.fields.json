@@ -1,0 +1,83 @@
+{
+  "note": "GDML has no field concept; this sidecar maps region name -> field assignment for whatever code builds G4FieldManagers after loading the GDML. orientation_ref names a ROT-DEFI SDUM this converter does not resolve further -- see docs/fluka_to_geant4_mapping.md.",
+  "assignments": [
+    {
+      "region": "IB201",
+      "kind": "DIPOLE",
+      "strength": 8.0612293376547,
+      "orientation_ref": "IB201____2"
+    },
+    {
+      "region": "IB102",
+      "kind": "DIPOLE",
+      "strength": -9.67344856147627,
+      "orientation_ref": "IB102____2"
+    },
+    {
+      "region": "IB203",
+      "kind": "DIPOLE",
+      "strength": 8.061201880529323,
+      "orientation_ref": "IB203____2"
+    },
+    {
+      "region": "IQF204",
+      "kind": "QUAD",
+      "strength": 0.852130548115892,
+      "orientation_ref": "IQF204___2"
+    },
+    {
+      "region": "IQF2A05",
+      "kind": "QUAD",
+      "strength": 0.852130548115892,
+      "orientation_ref": "IQF2A05__2"
+    },
+    {
+      "region": "IQD107",
+      "kind": "QUAD",
+      "strength": -1.15438392652311,
+      "orientation_ref": "IQD107___2"
+    },
+    {
+      "region": "IQD1A09",
+      "kind": "QUAD",
+      "strength": -1.15438392652311,
+      "orientation_ref": "IQD1A09__2"
+    },
+    {
+      "region": "IQF1B11",
+      "kind": "QUAD",
+      "strength": 2.051419196156156,
+      "orientation_ref": "IQF1B11__2"
+    },
+    {
+      "region": "IQF1A13",
+      "kind": "QUAD",
+      "strength": 2.418339702785713,
+      "orientation_ref": "IQF1A13__2"
+    },
+    {
+      "region": "IQF115",
+      "kind": "QUAD",
+      "strength": 3.002076872423643,
+      "orientation_ref": "IQF115___2"
+    },
+    {
+      "region": "IQF1d17",
+      "kind": "QUAD",
+      "strength": 3.002076872423643,
+      "orientation_ref": "IQF1d17__2"
+    },
+    {
+      "region": "IQF1Ad19",
+      "kind": "QUAD",
+      "strength": 2.418339702785713,
+      "orientation_ref": "IQF1Ad19_2"
+    },
+    {
+      "region": "IQF1Bd21",
+      "kind": "QUAD",
+      "strength": 2.051419196156156,
+      "orientation_ref": "IQF1Bd21_2"
+    }
+  ]
+}

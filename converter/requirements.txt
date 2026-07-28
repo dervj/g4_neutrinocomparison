@@ -1,0 +1,22 @@
+# Core
+numpy>=1.24
+
+# Used by flukageom.lattice (via _pyg4ometry_bridge.py) for the FLUKA
+# ROT-DEFI/LATTICE transform math -- see docs/fluka_to_geant4_mapping.md
+# for why this is delegated rather than reimplemented.
+#
+# On a machine with Homebrew (or another working native toolchain for
+# pyg4ometry's CGAL/OpenCASCADE extensions), a plain `pip install
+# pyg4ometry` is enough -- _pyg4ometry_bridge tries a normal import first.
+# In this development environment those extensions could not be made to
+# load (see the mapping doc), so the bridge falls back to importing only
+# pyg4ometry's pure-Python pieces, which additionally need:
+pyg4ometry>=1.4
+antlr4-python3-runtime==4.13.1
+networkx>=3
+pandas
+sympy>=1.7
+importlib-resources
+
+# Testing
+pytest>=7

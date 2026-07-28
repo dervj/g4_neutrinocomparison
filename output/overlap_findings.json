@@ -1,0 +1,3264 @@
+[
+  {
+    "a": "F2av8vi",
+    "b": "IF2v8vi",
+    "frac": 0.76,
+    "vol_cm3": 165457.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8vi",
+    "b": "IF2v8vi",
+    "frac": 0.753,
+    "vol_cm3": 189847.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8vi",
+    "b": "IB2v8vi",
+    "frac": 0.743,
+    "vol_cm3": 161829.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8vi",
+    "b": "IB1v8vi",
+    "frac": 0.74,
+    "vol_cm3": 161103.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "IF2v8vi",
+    "frac": 0.733,
+    "vol_cm3": 184806.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8vi",
+    "b": "ID1v8vi",
+    "frac": 0.73,
+    "vol_cm3": 195640.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "IB2v8vi",
+    "frac": 0.723,
+    "vol_cm3": 193853.3,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "ID1v8vi",
+    "frac": 0.723,
+    "vol_cm3": 280653.3,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "RW",
+    "b": "IB1v8vi",
+    "frac": 0.707,
+    "vol_cm3": 151289.5,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "F2av8vi",
+    "b": "ID1v8vi",
+    "frac": 0.703,
+    "vol_cm3": 153121.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8vi",
+    "b": "IF2v8vi",
+    "frac": 0.683,
+    "vol_cm3": 172608.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "LW",
+    "b": "IB1v8vi",
+    "frac": 0.677,
+    "vol_cm3": 144866.8,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "ID1v8vi",
+    "frac": 0.67,
+    "vol_cm3": 143824.1,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "IQF1A13",
+    "b": "IQF1Ad19",
+    "frac": 0.667,
+    "vol_cm3": 888000.0,
+    "category": "lattice-vs-lattice"
+  },
+  {
+    "a": "IQF115",
+    "b": "IQF1d17",
+    "frac": 0.643,
+    "vol_cm3": 856920.0,
+    "category": "lattice-vs-lattice"
+  },
+  {
+    "a": "LW",
+    "b": "F2av8vi",
+    "frac": 0.637,
+    "vol_cm3": 69352.7,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "IQF2A05",
+    "b": "IP100",
+    "frac": 0.633,
+    "vol_cm3": 1527600.0,
+    "category": "lattice-vs-lattice"
+  },
+  {
+    "a": "IQF1B11",
+    "b": "IQF1Bd21",
+    "frac": 0.627,
+    "vol_cm3": 609120.0,
+    "category": "lattice-vs-lattice"
+  },
+  {
+    "a": "LW",
+    "b": "IF2v8vi",
+    "frac": 0.623,
+    "vol_cm3": 78781.8,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "F2av8vi",
+    "frac": 0.623,
+    "vol_cm3": 67900.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IB2v8vi",
+    "frac": 0.607,
+    "vol_cm3": 81347.3,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8vi",
+    "b": "F2av8vi",
+    "frac": 0.59,
+    "vol_cm3": 128447.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "LW",
+    "b": "IB2v8vi",
+    "frac": 0.57,
+    "vol_cm3": 76430.7,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IF1v8vi",
+    "frac": 0.57,
+    "vol_cm3": 3334.7,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "IB2v8vi",
+    "b": "IFBv8vi",
+    "frac": 0.57,
+    "vol_cm3": 20012.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "LW",
+    "b": "IFAv8vi",
+    "frac": 0.567,
+    "vol_cm3": 7846.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8vi",
+    "b": "IF2v8vi",
+    "frac": 0.567,
+    "vol_cm3": 143138.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "LW",
+    "b": "D1av8vi",
+    "frac": 0.563,
+    "vol_cm3": 116766.7,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "F2av8vi",
+    "b": "IFBv8vi",
+    "frac": 0.56,
+    "vol_cm3": 19661.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "LW",
+    "b": "ID1v8vi",
+    "frac": 0.553,
+    "vol_cm3": 118780.1,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IF1v8sh",
+    "frac": 0.553,
+    "vol_cm3": 3258.8,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IF2v8vi",
+    "frac": 0.54,
+    "vol_cm3": 68249.5,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8vi",
+    "b": "IFBv8vi",
+    "frac": 0.533,
+    "vol_cm3": 18725.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8vi",
+    "b": "IFAv8vi",
+    "frac": 0.523,
+    "vol_cm3": 14473.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF2v8vi",
+    "b": "IFAv8vi",
+    "frac": 0.52,
+    "vol_cm3": 14381.3,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "IF1v8vi",
+    "frac": 0.51,
+    "vol_cm3": 5959.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "IFBv8vi",
+    "frac": 0.507,
+    "vol_cm3": 17788.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF2v8vi",
+    "b": "IFBv8vi",
+    "frac": 0.507,
+    "vol_cm3": 17788.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8vi",
+    "b": "IFAv8vi",
+    "frac": 0.5,
+    "vol_cm3": 13828.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "IFAv8vi",
+    "frac": 0.497,
+    "vol_cm3": 13736.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IFAv8vi",
+    "b": "IFBv8vi",
+    "frac": 0.497,
+    "vol_cm3": 9574.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "RW",
+    "b": "D1av8sh",
+    "frac": 0.493,
+    "vol_cm3": 102453.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IFBv8vi",
+    "frac": 0.487,
+    "vol_cm3": 8560.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "IB2v8vi",
+    "b": "IF1v8vi",
+    "frac": 0.487,
+    "vol_cm3": 5686.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8vi",
+    "b": "IB1v8vi",
+    "frac": 0.483,
+    "vol_cm3": 180011.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8vi",
+    "b": "IFBv8vi",
+    "frac": 0.483,
+    "vol_cm3": 16969.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8vi",
+    "b": "IF1v8vi",
+    "frac": 0.48,
+    "vol_cm3": 5608.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8vi",
+    "b": "IFAv8vi",
+    "frac": 0.48,
+    "vol_cm3": 13275.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8vi",
+    "b": "IF1v8vi",
+    "frac": 0.477,
+    "vol_cm3": 5569.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "RW",
+    "b": "IFAv8sh",
+    "frac": 0.473,
+    "vol_cm3": 6583.1,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "IF1v8vi",
+    "b": "IFAv8vi",
+    "frac": 0.473,
+    "vol_cm3": 5530.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8vi",
+    "b": "IF1v8sh",
+    "frac": 0.467,
+    "vol_cm3": 5489.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8vi",
+    "b": "IF1v8sh",
+    "frac": 0.467,
+    "vol_cm3": 5489.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8vi",
+    "b": "IF2v8vi",
+    "frac": 0.467,
+    "vol_cm3": 5452.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8sh",
+    "b": "IFBv8vi",
+    "frac": 0.463,
+    "vol_cm3": 3837.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "IF1v8sh",
+    "frac": 0.46,
+    "vol_cm3": 5410.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8vi",
+    "b": "IFBv8vi",
+    "frac": 0.46,
+    "vol_cm3": 3784.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8vi",
+    "b": "ID1v8vi",
+    "frac": 0.453,
+    "vol_cm3": 186736.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8vi",
+    "b": "IFAv8vi",
+    "frac": 0.453,
+    "vol_cm3": 12537.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8vi",
+    "b": "IF1v8vi",
+    "frac": 0.45,
+    "vol_cm3": 5258.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "IFAv8sh",
+    "frac": 0.45,
+    "vol_cm3": 12499.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF2v8vi",
+    "b": "IFAv8sh",
+    "frac": 0.45,
+    "vol_cm3": 12499.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8vi",
+    "b": "IB2v8vi",
+    "frac": 0.447,
+    "vol_cm3": 119706.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8vi",
+    "b": "IF1v8sh",
+    "frac": 0.437,
+    "vol_cm3": 5136.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "IFBv8sh",
+    "frac": 0.433,
+    "vol_cm3": 15264.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8vi",
+    "b": "IF1v8sh",
+    "frac": 0.433,
+    "vol_cm3": 5096.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8vi",
+    "b": "IFAv8sh",
+    "frac": 0.423,
+    "vol_cm3": 11759.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8vi",
+    "b": "IFBv8sh",
+    "frac": 0.423,
+    "vol_cm3": 14911.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8vi",
+    "b": "IFAv8sh",
+    "frac": 0.417,
+    "vol_cm3": 11573.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8sh",
+    "b": "IFAv8vi",
+    "frac": 0.417,
+    "vol_cm3": 4900.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8sh",
+    "b": "IF2v8vi",
+    "frac": 0.41,
+    "vol_cm3": 4822.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8vi",
+    "b": "IFAv8sh",
+    "frac": 0.407,
+    "vol_cm3": 11296.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IQF204",
+    "b": "IP100",
+    "frac": 0.407,
+    "vol_cm3": 120239.5,
+    "category": "lattice-vs-lattice"
+  },
+  {
+    "a": "ID1v8vi",
+    "b": "IFAv8sh",
+    "frac": 0.393,
+    "vol_cm3": 10925.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF2v8vi",
+    "b": "IFBv8sh",
+    "frac": 0.383,
+    "vol_cm3": 13502.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IFAv8sh",
+    "b": "IFBv8vi",
+    "frac": 0.36,
+    "vol_cm3": 6969.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8vi",
+    "b": "IFBv8sh",
+    "frac": 0.357,
+    "vol_cm3": 12563.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "RW",
+    "b": "IFBv8vi",
+    "frac": 0.35,
+    "vol_cm3": 6156.5,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "ID1v8vi",
+    "b": "IFBv8sh",
+    "frac": 0.35,
+    "vol_cm3": 12328.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8vi",
+    "b": "IFBv8sh",
+    "frac": 0.343,
+    "vol_cm3": 12093.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "RW",
+    "b": "IFAv8vi",
+    "frac": 0.34,
+    "vol_cm3": 4708.1,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "D1av8vi",
+    "frac": 0.33,
+    "vol_cm3": 68401.8,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IFBv8sh",
+    "frac": 0.313,
+    "vol_cm3": 5529.6,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IFAv8sh",
+    "frac": 0.283,
+    "vol_cm3": 3940.6,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IF1v8sh",
+    "frac": 0.28,
+    "vol_cm3": 1649.0,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IF1v8vi",
+    "frac": 0.28,
+    "vol_cm3": 1638.1,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "ID1v8sh",
+    "frac": 0.27,
+    "vol_cm3": 58069.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "D1av8sh",
+    "frac": 0.263,
+    "vol_cm3": 54688.0,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8yk",
+    "b": "ID1v8yk",
+    "frac": 0.237,
+    "vol_cm3": 349170.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8sh",
+    "b": "IF2v8sh",
+    "frac": 0.233,
+    "vol_cm3": 59059.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8sh",
+    "b": "ID1v8sh",
+    "frac": 0.223,
+    "vol_cm3": 92172.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "RW",
+    "b": "IF2v8sh",
+    "frac": 0.217,
+    "vol_cm3": 27439.7,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8sh",
+    "b": "F2av8sh",
+    "frac": 0.217,
+    "vol_cm3": 47273.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8sh",
+    "b": "IB1v8vi",
+    "frac": 0.217,
+    "vol_cm3": 80696.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8sh",
+    "b": "ID1v8vi",
+    "frac": 0.217,
+    "vol_cm3": 89250.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8cl",
+    "b": "ID1v8cl",
+    "frac": 0.217,
+    "vol_cm3": 176750.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8sh",
+    "b": "IB2v8sh",
+    "frac": 0.21,
+    "vol_cm3": 56392.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8yk",
+    "b": "IB2v8yk",
+    "frac": 0.21,
+    "vol_cm3": 248194.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8cl",
+    "b": "IF2v8cl",
+    "frac": 0.2,
+    "vol_cm3": 105056.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8sh",
+    "b": "IB2v8vi",
+    "frac": 0.193,
+    "vol_cm3": 51813.3,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "LW",
+    "b": "IB2v8sh",
+    "frac": 0.18,
+    "vol_cm3": 24184.3,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8sh",
+    "b": "IF2v8vi",
+    "frac": 0.18,
+    "vol_cm3": 45467.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "LW",
+    "b": "IB1v8sh",
+    "frac": 0.177,
+    "vol_cm3": 37898.1,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IB2v8sh",
+    "frac": 0.177,
+    "vol_cm3": 23736.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "IB2v8vi",
+    "b": "IF1v8cl",
+    "frac": 0.177,
+    "vol_cm3": 12811.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8sh",
+    "b": "IF2v8sh",
+    "frac": 0.177,
+    "vol_cm3": 44612.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "RW",
+    "b": "IB1v8sh",
+    "frac": 0.173,
+    "vol_cm3": 37183.0,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "ID1v8vi",
+    "b": "IF1v8cl",
+    "frac": 0.173,
+    "vol_cm3": 12570.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "RW",
+    "b": "F2av8sh",
+    "frac": 0.167,
+    "vol_cm3": 18194.8,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8sh",
+    "b": "IB2v8sh",
+    "frac": 0.167,
+    "vol_cm3": 44756.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8in",
+    "b": "IFBv8sh",
+    "frac": 0.167,
+    "vol_cm3": 4554.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "RW",
+    "b": "ID1v8sh",
+    "frac": 0.163,
+    "vol_cm3": 35128.3,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "F2av8vi",
+    "b": "IF1v8cl",
+    "frac": 0.163,
+    "vol_cm3": 11844.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8cl",
+    "b": "IB2v8cl",
+    "frac": 0.163,
+    "vol_cm3": 112059.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8vi",
+    "b": "IF1v8in",
+    "frac": 0.16,
+    "vol_cm3": 7267.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8yk",
+    "b": "IF2v8yk",
+    "frac": 0.16,
+    "vol_cm3": 154796.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "BP_VAC",
+    "b": "IB1v8vi",
+    "frac": 0.157,
+    "vol_cm3": 3547.1,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "F2av8cl",
+    "b": "IFAv8yk",
+    "frac": 0.157,
+    "vol_cm3": 41014.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8sh",
+    "b": "IFAv8cl",
+    "frac": 0.153,
+    "vol_cm3": 16784.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "IF1v8cl",
+    "frac": 0.153,
+    "vol_cm3": 11119.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8sh",
+    "b": "IF2v8sh",
+    "frac": 0.153,
+    "vol_cm3": 38720.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8sh",
+    "b": "IFBv8cl",
+    "frac": 0.153,
+    "vol_cm3": 16593.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8sh",
+    "b": "IB1v8sh",
+    "frac": 0.15,
+    "vol_cm3": 55978.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "IF1v8in",
+    "frac": 0.15,
+    "vol_cm3": 6813.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8vi",
+    "b": "IF1v8in",
+    "frac": 0.15,
+    "vol_cm3": 6813.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "LW",
+    "b": "F2av8sh",
+    "frac": 0.147,
+    "vol_cm3": 16011.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8cl",
+    "b": "F2av8cl",
+    "frac": 0.147,
+    "vol_cm3": 69529.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8cl",
+    "b": "IF2v8cl",
+    "frac": 0.147,
+    "vol_cm3": 77041.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8cl",
+    "b": "IF2v8vi",
+    "frac": 0.147,
+    "vol_cm3": 10636.3,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IFBv8yk",
+    "frac": 0.143,
+    "vol_cm3": 35765.0,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IF1v8cl",
+    "frac": 0.143,
+    "vol_cm3": 5203.5,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IF1v8cl",
+    "frac": 0.143,
+    "vol_cm3": 5203.5,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "F2av8sh",
+    "b": "IFAv8cl",
+    "frac": 0.143,
+    "vol_cm3": 15689.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8yk",
+    "b": "IF2v8yk",
+    "frac": 0.143,
+    "vol_cm3": 138672.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8sh",
+    "b": "ID1v8sh",
+    "frac": 0.14,
+    "vol_cm3": 37595.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF2v8cl",
+    "b": "IFAv8yk",
+    "frac": 0.137,
+    "vol_cm3": 37411.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8vi",
+    "b": "IFAv8cl",
+    "frac": 0.133,
+    "vol_cm3": 14594.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "LW",
+    "b": "IFBv8sh",
+    "frac": 0.13,
+    "vol_cm3": 2294.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8vi",
+    "b": "IF1v8cl",
+    "frac": 0.13,
+    "vol_cm3": 9427.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8sh",
+    "b": "IFBv8cl",
+    "frac": 0.13,
+    "vol_cm3": 14607.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8vi",
+    "b": "IF1v8in",
+    "frac": 0.13,
+    "vol_cm3": 5905.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8vi",
+    "b": "IFAv8in",
+    "frac": 0.13,
+    "vol_cm3": 9808.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8yk",
+    "b": "ID1v8yk",
+    "frac": 0.13,
+    "vol_cm3": 132479.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8sh",
+    "b": "IFBv8cl",
+    "frac": 0.13,
+    "vol_cm3": 14607.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IB2v8vi",
+    "frac": 0.127,
+    "vol_cm3": 33946.7,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IFBv8sh",
+    "frac": 0.127,
+    "vol_cm3": 4461.8,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IF1v8in",
+    "frac": 0.127,
+    "vol_cm3": 2880.3,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IF2v8sh",
+    "frac": 0.127,
+    "vol_cm3": 16041.6,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8sh",
+    "b": "F2av8vi",
+    "frac": 0.127,
+    "vol_cm3": 27576.3,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8cl",
+    "b": "IFBv8yk",
+    "frac": 0.127,
+    "vol_cm3": 28762.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8vi",
+    "b": "IF1v8in",
+    "frac": 0.127,
+    "vol_cm3": 5753.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8in",
+    "b": "IF2v8vi",
+    "frac": 0.127,
+    "vol_cm3": 5753.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IB2v8yk",
+    "frac": 0.123,
+    "vol_cm3": 145765.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IB1v8cl",
+    "frac": 0.123,
+    "vol_cm3": 67595.0,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8yk",
+    "b": "F2av8yk",
+    "frac": 0.123,
+    "vol_cm3": 110692.3,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8sh",
+    "b": "IB1v8sh",
+    "frac": 0.123,
+    "vol_cm3": 26909.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8sh",
+    "b": "IB2v8sh",
+    "frac": 0.123,
+    "vol_cm3": 26909.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8cl",
+    "b": "IF2v8cl",
+    "frac": 0.123,
+    "vol_cm3": 58468.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8yk",
+    "b": "IF2v8yk",
+    "frac": 0.123,
+    "vol_cm3": 110692.3,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8sh",
+    "b": "ID1v8sh",
+    "frac": 0.123,
+    "vol_cm3": 47949.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8sh",
+    "b": "IF2v8sh",
+    "frac": 0.123,
+    "vol_cm3": 31217.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "BP_VAC",
+    "b": "D1av8vi",
+    "frac": 0.12,
+    "vol_cm3": 2364.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IFAv8cl",
+    "frac": 0.12,
+    "vol_cm3": 6575.5,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8cl",
+    "b": "IB2v8cl",
+    "frac": 0.12,
+    "vol_cm3": 67616.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8cl",
+    "b": "IFAv8yk",
+    "frac": 0.12,
+    "vol_cm3": 32848.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8sh",
+    "b": "ID1v8vi",
+    "frac": 0.12,
+    "vol_cm3": 26182.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8sh",
+    "b": "IF2v8sh",
+    "frac": 0.12,
+    "vol_cm3": 26182.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8yk",
+    "b": "ID1v8yk",
+    "frac": 0.12,
+    "vol_cm3": 107700.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8cl",
+    "b": "IFAv8yk",
+    "frac": 0.12,
+    "vol_cm3": 32848.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "F2av8vi",
+    "frac": 0.117,
+    "vol_cm3": 25399.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IFAv8yk",
+    "frac": 0.117,
+    "vol_cm3": 31936.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "IB2v8vi",
+    "b": "IFAv8in",
+    "frac": 0.117,
+    "vol_cm3": 8802.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8yk",
+    "b": "IF2v8yk",
+    "frac": 0.117,
+    "vol_cm3": 112872.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8cl",
+    "b": "IFBv8yk",
+    "frac": 0.117,
+    "vol_cm3": 26491.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "RW",
+    "b": "IB1v8cl",
+    "frac": 0.113,
+    "vol_cm3": 62114.3,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IF2v8vi",
+    "frac": 0.11,
+    "vol_cm3": 27785.7,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IFAv8cl",
+    "frac": 0.11,
+    "vol_cm3": 6027.6,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "F2av8sh",
+    "b": "IB1v8vi",
+    "frac": 0.11,
+    "vol_cm3": 24000.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8sh",
+    "b": "ID1v8sh",
+    "frac": 0.11,
+    "vol_cm3": 24000.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8sh",
+    "b": "IFBv8cl",
+    "frac": 0.11,
+    "vol_cm3": 11903.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8vi",
+    "b": "IFAv8cl",
+    "frac": 0.11,
+    "vol_cm3": 12040.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "F2av8yk",
+    "frac": 0.107,
+    "vol_cm3": 95733.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IFBv8cl",
+    "frac": 0.107,
+    "vol_cm3": 11985.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "ID1v8cl",
+    "frac": 0.107,
+    "vol_cm3": 43527.7,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8yk",
+    "b": "IB2v8yk",
+    "frac": 0.107,
+    "vol_cm3": 108700.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "IFAv8in",
+    "frac": 0.107,
+    "vol_cm3": 8048.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IF1v8yk",
+    "frac": 0.103,
+    "vol_cm3": 22022.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IF2v8yk",
+    "frac": 0.103,
+    "vol_cm3": 99972.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "D1av8yk",
+    "frac": 0.103,
+    "vol_cm3": 76262.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IF1v8in",
+    "frac": 0.103,
+    "vol_cm3": 2349.7,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IFAv8in",
+    "frac": 0.103,
+    "vol_cm3": 3902.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8cl",
+    "b": "IB1v8cl",
+    "frac": 0.103,
+    "vol_cm3": 84296.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8yk",
+    "b": "IB1v8yk",
+    "frac": 0.103,
+    "vol_cm3": 152454.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF2v8sh",
+    "b": "IFBv8cl",
+    "frac": 0.103,
+    "vol_cm3": 11208.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IFAv8sh",
+    "b": "IFBv8sh",
+    "frac": 0.103,
+    "vol_cm3": 2000.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "IFAv8cl",
+    "frac": 0.1,
+    "vol_cm3": 10946.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8cl",
+    "b": "ID1v8cl",
+    "frac": 0.1,
+    "vol_cm3": 81577.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8in",
+    "b": "IF2v8cl",
+    "frac": 0.1,
+    "vol_cm3": 52528.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "RW",
+    "b": "ID1v8cl",
+    "frac": 0.097,
+    "vol_cm3": 39446.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "F2av8sh",
+    "b": "IB2v8vi",
+    "frac": 0.097,
+    "vol_cm3": 21091.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8sh",
+    "b": "IFBv8cl",
+    "frac": 0.097,
+    "vol_cm3": 9058.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8cl",
+    "b": "ID1v8cl",
+    "frac": 0.097,
+    "vol_cm3": 45826.3,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8cl",
+    "b": "IF1v8yk",
+    "frac": 0.097,
+    "vol_cm3": 20601.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8cl",
+    "b": "IFBv8sh",
+    "frac": 0.097,
+    "vol_cm3": 3405.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "RW",
+    "b": "ID1v8yk",
+    "frac": 0.093,
+    "vol_cm3": 68882.1,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LBb",
+    "b": "F2av8cl",
+    "frac": 0.093,
+    "vol_cm3": 18714.0,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "IB1v8yk",
+    "b": "IF2v8yk",
+    "frac": 0.093,
+    "vol_cm3": 90298.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8vi",
+    "b": "IFBv8in",
+    "frac": 0.093,
+    "vol_cm3": 7699.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8cl",
+    "b": "IFBv8yk",
+    "frac": 0.093,
+    "vol_cm3": 23288.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8cl",
+    "b": "IFAv8in",
+    "frac": 0.093,
+    "vol_cm3": 6768.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IFBv8vi",
+    "frac": 0.09,
+    "vol_cm3": 3159.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IB1v8yk",
+    "frac": 0.09,
+    "vol_cm3": 84971.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "ID1v8vi",
+    "b": "IFAv8in",
+    "frac": 0.09,
+    "vol_cm3": 6790.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "LW",
+    "b": "F2av8cl",
+    "frac": 0.087,
+    "vol_cm3": 20556.5,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IF2v8cl",
+    "frac": 0.087,
+    "vol_cm3": 22777.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IB1v8yk",
+    "frac": 0.087,
+    "vol_cm3": 81824.8,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8in",
+    "b": "ID1v8in",
+    "frac": 0.087,
+    "vol_cm3": 57179.3,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8yk",
+    "b": "IFAv8yk",
+    "frac": 0.087,
+    "vol_cm3": 18470.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF2v8vi",
+    "b": "IFAv8in",
+    "frac": 0.087,
+    "vol_cm3": 6539.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF2v8cl",
+    "b": "IFBv8yk",
+    "frac": 0.087,
+    "vol_cm3": 18345.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "BP_VAC",
+    "b": "IFAv8vi",
+    "frac": 0.083,
+    "vol_cm3": 563.0,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "ID1v8yk",
+    "frac": 0.083,
+    "vol_cm3": 61501.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "F2av8in",
+    "frac": 0.083,
+    "vol_cm3": 15664.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "IFBv8in",
+    "frac": 0.083,
+    "vol_cm3": 6874.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8in",
+    "b": "ID1v8cl",
+    "frac": 0.083,
+    "vol_cm3": 67980.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8cl",
+    "b": "IFBv8yk",
+    "frac": 0.083,
+    "vol_cm3": 20793.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8in",
+    "b": "ID1v8cl",
+    "frac": 0.083,
+    "vol_cm3": 46955.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "BP_VAC",
+    "b": "IB2v8vi",
+    "frac": 0.08,
+    "vol_cm3": 1134.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "D1av8cl",
+    "frac": 0.08,
+    "vol_cm3": 32645.8,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IFAv8in",
+    "frac": 0.08,
+    "vol_cm3": 3021.6,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "F2av8cl",
+    "b": "ID1v8in",
+    "frac": 0.08,
+    "vol_cm3": 36456.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8yk",
+    "b": "ID1v8yk",
+    "frac": 0.08,
+    "vol_cm3": 118029.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8vi",
+    "b": "IF2v8sh",
+    "frac": 0.08,
+    "vol_cm3": 20248.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "ID1v8vi",
+    "frac": 0.077,
+    "vol_cm3": 32899.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "BP_VAC",
+    "b": "F2av8vi",
+    "frac": 0.077,
+    "vol_cm3": 1019.8,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "BP_VAC",
+    "b": "ID1v8vi",
+    "frac": 0.077,
+    "vol_cm3": 1573.6,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "ID1v8in",
+    "frac": 0.077,
+    "vol_cm3": 25302.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "D1av8yk",
+    "frac": 0.077,
+    "vol_cm3": 56581.8,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RBb",
+    "b": "F2av8cl",
+    "frac": 0.077,
+    "vol_cm3": 15372.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8vi",
+    "b": "IFAv8in",
+    "frac": 0.077,
+    "vol_cm3": 5784.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8vi",
+    "b": "IFAv8cl",
+    "frac": 0.077,
+    "vol_cm3": 8392.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8in",
+    "b": "IF1v8yk",
+    "frac": 0.077,
+    "vol_cm3": 15906.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8cl",
+    "b": "IF2v8cl",
+    "frac": 0.077,
+    "vol_cm3": 40271.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IFAv8yk",
+    "b": "IFBv8yk",
+    "frac": 0.077,
+    "vol_cm3": 15314.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "D1av8sh",
+    "frac": 0.073,
+    "vol_cm3": 30444.6,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IB2v8cl",
+    "frac": 0.073,
+    "vol_cm3": 50312.5,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "F2av8in",
+    "frac": 0.073,
+    "vol_cm3": 13784.7,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "D1av8cl",
+    "frac": 0.073,
+    "vol_cm3": 29925.3,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IF1v8yk",
+    "frac": 0.073,
+    "vol_cm3": 7823.8,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8cl",
+    "b": "IB2v8in",
+    "frac": 0.073,
+    "vol_cm3": 41321.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8cl",
+    "b": "IB2v8in",
+    "frac": 0.073,
+    "vol_cm3": 34764.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8yk",
+    "b": "IB2v8cl",
+    "frac": 0.073,
+    "vol_cm3": 50312.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8yk",
+    "b": "IB2v8yk",
+    "frac": 0.073,
+    "vol_cm3": 65817.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF2v8vi",
+    "b": "IFBv8in",
+    "frac": 0.073,
+    "vol_cm3": 6049.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IF1v8sh",
+    "frac": 0.07,
+    "vol_cm3": 823.3,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IF2v8cl",
+    "frac": 0.07,
+    "vol_cm3": 36769.6,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IFAv8sh",
+    "frac": 0.07,
+    "vol_cm3": 1944.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "BP_VAC",
+    "b": "IF1v8vi",
+    "frac": 0.07,
+    "vol_cm3": 468.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "F2av8cl",
+    "frac": 0.07,
+    "vol_cm3": 16603.3,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8sh",
+    "b": "IFBv8in",
+    "frac": 0.07,
+    "vol_cm3": 5774.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8cl",
+    "b": "ID1v8cl",
+    "frac": 0.07,
+    "vol_cm3": 39442.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8vi",
+    "b": "IFBv8in",
+    "frac": 0.07,
+    "vol_cm3": 5774.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IB1v8vi",
+    "frac": 0.067,
+    "vol_cm3": 28533.3,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IF2v8in",
+    "frac": 0.067,
+    "vol_cm3": 14057.1,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IF2v8cl",
+    "frac": 0.067,
+    "vol_cm3": 17520.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8cl",
+    "b": "IB1v8in",
+    "frac": 0.067,
+    "vol_cm3": 54384.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8yk",
+    "b": "IB1v8yk",
+    "frac": 0.067,
+    "vol_cm3": 59833.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8in",
+    "b": "IF2v8cl",
+    "frac": 0.067,
+    "vol_cm3": 35018.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF2v8vi",
+    "b": "IFAv8cl",
+    "frac": 0.067,
+    "vol_cm3": 7297.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "RW",
+    "b": "IB1v8in",
+    "frac": 0.063,
+    "vol_cm3": 28665.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LBb",
+    "b": "IF2v8cl",
+    "frac": 0.063,
+    "vol_cm3": 13034.6,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_CHAM",
+    "b": "IB1v8vi",
+    "frac": 0.063,
+    "vol_cm3": 46.8,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "IB1v8in",
+    "b": "IB2v8in",
+    "frac": 0.063,
+    "vol_cm3": 35883.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8in",
+    "b": "IFAv8yk",
+    "frac": 0.063,
+    "vol_cm3": 17336.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8cb",
+    "b": "IFBv8sh",
+    "frac": 0.063,
+    "vol_cm3": 2230.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "ID1v8yk",
+    "frac": 0.06,
+    "vol_cm3": 88522.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IF1v8cl",
+    "frac": 0.06,
+    "vol_cm3": 4351.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IFBv8in",
+    "frac": 0.06,
+    "vol_cm3": 4949.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "D1av8in",
+    "frac": 0.06,
+    "vol_cm3": 19801.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RBb",
+    "b": "IF2v8cl",
+    "frac": 0.06,
+    "vol_cm3": 12348.6,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_CHAM",
+    "b": "ID1v8vi",
+    "frac": 0.06,
+    "vol_cm3": 44.3,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "F2av8in",
+    "b": "IB1v8sh",
+    "frac": 0.06,
+    "vol_cm3": 16112.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8yk",
+    "b": "IB1v8cl",
+    "frac": 0.06,
+    "vol_cm3": 41164.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8cl",
+    "b": "IFAv8yk",
+    "frac": 0.06,
+    "vol_cm3": 16424.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8vi",
+    "b": "IF1v8cb",
+    "frac": 0.06,
+    "vol_cm3": 3915.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "BP_VAC",
+    "b": "IF2v8vi",
+    "frac": 0.057,
+    "vol_cm3": 755.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "BP_VAC",
+    "b": "IFBv8vi",
+    "frac": 0.057,
+    "vol_cm3": 266.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "D1av8in",
+    "frac": 0.057,
+    "vol_cm3": 18701.8,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_CHAM",
+    "b": "F2av8vi",
+    "frac": 0.057,
+    "vol_cm3": 41.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "F2av8sh",
+    "b": "IF2v8vi",
+    "frac": 0.057,
+    "vol_cm3": 12363.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8cl",
+    "b": "IB1v8in",
+    "frac": 0.057,
+    "vol_cm3": 26863.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8cl",
+    "b": "IFBv8yk",
+    "frac": 0.057,
+    "vol_cm3": 10825.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "IF2v8sh",
+    "frac": 0.057,
+    "vol_cm3": 14281.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8cl",
+    "b": "IF2v8cl",
+    "frac": 0.057,
+    "vol_cm3": 29765.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8cl",
+    "b": "IFAv8yk",
+    "frac": 0.057,
+    "vol_cm3": 15512.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8sh",
+    "b": "IFAv8sh",
+    "frac": 0.057,
+    "vol_cm3": 666.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8yk",
+    "b": "IF2v8cl",
+    "frac": 0.057,
+    "vol_cm3": 12076.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF2v8sh",
+    "b": "IFAv8cl",
+    "frac": 0.057,
+    "vol_cm3": 6202.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "D1av8yk",
+    "frac": 0.053,
+    "vol_cm3": 78686.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "F2av8sh",
+    "frac": 0.053,
+    "vol_cm3": 11636.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "F2av8cl",
+    "frac": 0.053,
+    "vol_cm3": 25283.5,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IF2v8sh",
+    "frac": 0.053,
+    "vol_cm3": 13499.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IFAv8cl",
+    "frac": 0.053,
+    "vol_cm3": 5837.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IB2v8cl",
+    "frac": 0.053,
+    "vol_cm3": 18307.6,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IF1v8yk",
+    "frac": 0.053,
+    "vol_cm3": 5690.0,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IB2v8cl",
+    "frac": 0.053,
+    "vol_cm3": 18307.6,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8sh",
+    "b": "IF1v8cl",
+    "frac": 0.053,
+    "vol_cm3": 3867.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8in",
+    "b": "F2av8cl",
+    "frac": 0.053,
+    "vol_cm3": 24304.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8in",
+    "b": "IF1v8yk",
+    "frac": 0.053,
+    "vol_cm3": 11366.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8vi",
+    "b": "IFBv8in",
+    "frac": 0.053,
+    "vol_cm3": 4399.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8in",
+    "b": "IFAv8sh",
+    "frac": 0.053,
+    "vol_cm3": 1481.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IFAv8in",
+    "b": "IFBv8sh",
+    "frac": 0.053,
+    "vol_cm3": 1878.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IFAv8cl",
+    "b": "IFBv8in",
+    "frac": 0.053,
+    "vol_cm3": 4260.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "LW",
+    "b": "IF2v8yk",
+    "frac": 0.05,
+    "vol_cm3": 24203.0,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IFBv8cl",
+    "frac": 0.05,
+    "vol_cm3": 2813.7,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_CHAM",
+    "b": "IFBv8vi",
+    "frac": 0.05,
+    "vol_cm3": 36.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "IB2v8vi",
+    "b": "IF2v8sh",
+    "frac": 0.05,
+    "vol_cm3": 12600.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8cl",
+    "b": "IF2v8yk",
+    "frac": 0.05,
+    "vol_cm3": 34304.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8vi",
+    "b": "IF1v8cb",
+    "frac": 0.05,
+    "vol_cm3": 3262.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8in",
+    "b": "IFAv8yk",
+    "frac": 0.05,
+    "vol_cm3": 12583.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8cl",
+    "b": "IF1v8yk",
+    "frac": 0.05,
+    "vol_cm3": 10656.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8yk",
+    "b": "IF2v8in",
+    "frac": 0.05,
+    "vol_cm3": 10656.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IB1v8cl",
+    "frac": 0.047,
+    "vol_cm3": 51131.7,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "F2av8yk",
+    "frac": 0.047,
+    "vol_cm3": 20955.7,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IF2v8in",
+    "frac": 0.047,
+    "vol_cm3": 9840.0,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LBb",
+    "b": "IFAv8yk",
+    "frac": 0.047,
+    "vol_cm3": 4520.6,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_CHAM",
+    "b": "IF2v8vi",
+    "frac": 0.047,
+    "vol_cm3": 34.5,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8in",
+    "b": "IF2v8in",
+    "frac": 0.047,
+    "vol_cm3": 19666.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "IF1v8cb",
+    "frac": 0.047,
+    "vol_cm3": 3045.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8sh",
+    "b": "IFAv8cl",
+    "frac": 0.047,
+    "vol_cm3": 5108.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8in",
+    "b": "IFAv8yk",
+    "frac": 0.047,
+    "vol_cm3": 12774.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8cl",
+    "b": "ID1v8yk",
+    "frac": 0.047,
+    "vol_cm3": 32017.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "LW",
+    "b": "IF1v8cb",
+    "frac": 0.043,
+    "vol_cm3": 1415.5,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IFAv8yk",
+    "frac": 0.043,
+    "vol_cm3": 5938.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "F2av8yk",
+    "frac": 0.043,
+    "vol_cm3": 19458.8,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_CHAM",
+    "b": "D1av8vi",
+    "frac": 0.043,
+    "vol_cm3": 32.0,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_CHAM",
+    "b": "IB2v8vi",
+    "frac": 0.043,
+    "vol_cm3": 32.0,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8vi",
+    "b": "IF1v8cb",
+    "frac": 0.043,
+    "vol_cm3": 2827.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8in",
+    "b": "ID1v8sh",
+    "frac": 0.043,
+    "vol_cm3": 12868.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8cl",
+    "b": "IB2v8cl",
+    "frac": 0.043,
+    "vol_cm3": 20542.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8sh",
+    "b": "IF1v8yk",
+    "frac": 0.043,
+    "vol_cm3": 6426.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8sh",
+    "b": "IFAv8cl",
+    "frac": 0.043,
+    "vol_cm3": 4743.3,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IB1v8yk",
+    "frac": 0.04,
+    "vol_cm3": 75499.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "ID1v8in",
+    "frac": 0.04,
+    "vol_cm3": 13201.3,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IFBv8in",
+    "frac": 0.04,
+    "vol_cm3": 1652.7,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IFBv8cl",
+    "frac": 0.04,
+    "vol_cm3": 2251.0,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8in",
+    "b": "IFAv8yk",
+    "frac": 0.04,
+    "vol_cm3": 10066.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8cb",
+    "b": "F2av8cl",
+    "frac": 0.04,
+    "vol_cm3": 18962.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8in",
+    "b": "IFBv8cl",
+    "frac": 0.04,
+    "vol_cm3": 4494.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8cl",
+    "b": "IB1v8cl",
+    "frac": 0.04,
+    "vol_cm3": 18962.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8vi",
+    "b": "IFAv8cb",
+    "frac": 0.04,
+    "vol_cm3": 4019.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8sh",
+    "b": "ID1v8vi",
+    "frac": 0.04,
+    "vol_cm3": 10741.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8vi",
+    "b": "IFAv8cb",
+    "frac": 0.04,
+    "vol_cm3": 4019.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8sh",
+    "b": "IFAv8cl",
+    "frac": 0.04,
+    "vol_cm3": 4378.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF2v8yk",
+    "b": "IFBv8yk",
+    "frac": 0.04,
+    "vol_cm3": 9980.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "LW",
+    "b": "IFBv8in",
+    "frac": 0.037,
+    "vol_cm3": 1515.0,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LBb",
+    "b": "IB2v8in",
+    "frac": 0.037,
+    "vol_cm3": 7546.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LBb",
+    "b": "ID1v8cl",
+    "frac": 0.037,
+    "vol_cm3": 11540.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8sh",
+    "b": "IF1v8yk",
+    "frac": 0.037,
+    "vol_cm3": 6048.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8vi",
+    "b": "IFBv8vf",
+    "frac": 0.037,
+    "vol_cm3": 1287.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "ID1v8sh",
+    "frac": 0.037,
+    "vol_cm3": 14226.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8vi",
+    "b": "IF1v8vf",
+    "frac": 0.037,
+    "vol_cm3": 428.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8in",
+    "b": "IF1v8yk",
+    "frac": 0.037,
+    "vol_cm3": 7814.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8in",
+    "b": "IFBv8vi",
+    "frac": 0.037,
+    "vol_cm3": 1001.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8cl",
+    "b": "IFAv8cl",
+    "frac": 0.037,
+    "vol_cm3": 2659.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF2v8vi",
+    "b": "IFAv8cb",
+    "frac": 0.037,
+    "vol_cm3": 3684.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IFAv8cl",
+    "b": "IFBv8cl",
+    "frac": 0.037,
+    "vol_cm3": 2928.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IB1v8in",
+    "frac": 0.033,
+    "vol_cm3": 30161.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IF1v8in",
+    "frac": 0.033,
+    "vol_cm3": 1514.1,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IF1v8vf",
+    "frac": 0.033,
+    "vol_cm3": 195.0,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IFAv8cb",
+    "frac": 0.033,
+    "vol_cm3": 1676.8,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IFAv8yk",
+    "frac": 0.033,
+    "vol_cm3": 4567.8,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IFBv8vb",
+    "frac": 0.033,
+    "vol_cm3": 586.3,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LBb",
+    "b": "IB2v8cl",
+    "frac": 0.033,
+    "vol_cm3": 6860.3,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LBb",
+    "b": "IF1v8yk",
+    "frac": 0.033,
+    "vol_cm3": 2560.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RBb",
+    "b": "IB2v8in",
+    "frac": 0.033,
+    "vol_cm3": 6860.3,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_CHAM",
+    "b": "IF1v8vi",
+    "frac": 0.033,
+    "vol_cm3": 24.6,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8cl",
+    "b": "IF1v8yk",
+    "frac": 0.033,
+    "vol_cm3": 7104.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8sh",
+    "b": "IFBv8in",
+    "frac": 0.033,
+    "vol_cm3": 2750.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8in",
+    "b": "IB2v8sh",
+    "frac": 0.033,
+    "vol_cm3": 8951.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8yk",
+    "b": "ID1v8cl",
+    "frac": 0.033,
+    "vol_cm3": 18782.3,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8in",
+    "b": "IF2v8in",
+    "frac": 0.033,
+    "vol_cm3": 14047.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8sb",
+    "b": "IF2v8vi",
+    "frac": 0.033,
+    "vol_cm3": 392.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8cb",
+    "b": "IF2v8vi",
+    "frac": 0.033,
+    "vol_cm3": 2175.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "D1av8cl",
+    "frac": 0.03,
+    "vol_cm3": 24473.1,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "ID1v8sh",
+    "frac": 0.03,
+    "vol_cm3": 12898.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "ID1v8cl",
+    "frac": 0.03,
+    "vol_cm3": 24473.1,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IFAv8in",
+    "frac": 0.03,
+    "vol_cm3": 2263.5,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IFAv8cb",
+    "frac": 0.03,
+    "vol_cm3": 1509.1,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IFBv8vf",
+    "frac": 0.03,
+    "vol_cm3": 527.7,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IFAv8sb",
+    "frac": 0.03,
+    "vol_cm3": 417.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RBb",
+    "b": "ID1v8cl",
+    "frac": 0.03,
+    "vol_cm3": 9442.5,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8yk",
+    "b": "IB2v8cl",
+    "frac": 0.03,
+    "vol_cm3": 20582.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8in",
+    "b": "IF2v8sh",
+    "frac": 0.03,
+    "vol_cm3": 7593.3,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8in",
+    "b": "IFBv8yk",
+    "frac": 0.03,
+    "vol_cm3": 6849.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8cl",
+    "b": "ID1v8yk",
+    "frac": 0.03,
+    "vol_cm3": 29798.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8vi",
+    "b": "IFBv8vf",
+    "frac": 0.03,
+    "vol_cm3": 1053.3,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8sh",
+    "b": "IF1v8yk",
+    "frac": 0.03,
+    "vol_cm3": 4920.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8cb",
+    "b": "IF2v8cl",
+    "frac": 0.03,
+    "vol_cm3": 15758.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IB1v8sh",
+    "frac": 0.027,
+    "vol_cm3": 11436.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IFAv8vi",
+    "frac": 0.027,
+    "vol_cm3": 737.5,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IB1v8in",
+    "frac": 0.027,
+    "vol_cm3": 12069.6,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IB2v8yk",
+    "frac": 0.027,
+    "vol_cm3": 15768.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "D1av8cb",
+    "frac": 0.027,
+    "vol_cm3": 10348.3,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IF1v8cb",
+    "frac": 0.027,
+    "vol_cm3": 871.1,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IF2v8yk",
+    "frac": 0.027,
+    "vol_cm3": 12908.3,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RBb",
+    "b": "IB2v8cl",
+    "frac": 0.027,
+    "vol_cm3": 5488.3,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8sh",
+    "b": "F2av8in",
+    "frac": 0.027,
+    "vol_cm3": 7966.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8sh",
+    "b": "IFBv8cb",
+    "frac": 0.027,
+    "vol_cm3": 2788.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8cb",
+    "b": "IF2v8cl",
+    "frac": 0.027,
+    "vol_cm3": 14007.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8vi",
+    "b": "IFAv8cb",
+    "frac": 0.027,
+    "vol_cm3": 2679.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8in",
+    "b": "IF2v8in",
+    "frac": 0.027,
+    "vol_cm3": 10018.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8cl",
+    "b": "ID1v8cb",
+    "frac": 0.027,
+    "vol_cm3": 12641.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8cl",
+    "b": "IF2v8cb",
+    "frac": 0.027,
+    "vol_cm3": 12641.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "IFAv8vf",
+    "frac": 0.027,
+    "vol_cm3": 737.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8cb",
+    "b": "IFBv8yk",
+    "frac": 0.027,
+    "vol_cm3": 6654.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8vi",
+    "b": "IFBv8cb",
+    "frac": 0.027,
+    "vol_cm3": 2788.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8yk",
+    "b": "IFBv8cl",
+    "frac": 0.027,
+    "vol_cm3": 2996.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "D1av8vi",
+    "frac": 0.023,
+    "vol_cm3": 9668.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "F2av8cb",
+    "frac": 0.023,
+    "vol_cm3": 5238.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IF1v8sb",
+    "frac": 0.023,
+    "vol_cm3": 137.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IF2v8vb",
+    "frac": 0.023,
+    "vol_cm3": 2949.1,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RBb",
+    "b": "D1av8cl",
+    "frac": 0.023,
+    "vol_cm3": 7344.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RBb",
+    "b": "IF1v8yk",
+    "frac": 0.023,
+    "vol_cm3": 1792.6,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_CHAM",
+    "b": "IFAv8vi",
+    "frac": 0.023,
+    "vol_cm3": 17.2,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8vi",
+    "b": "ID1v8sh",
+    "frac": 0.023,
+    "vol_cm3": 9629.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8vi",
+    "b": "IFAv8vf",
+    "frac": 0.023,
+    "vol_cm3": 645.3,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8cb",
+    "b": "IFAv8yk",
+    "frac": 0.023,
+    "vol_cm3": 6387.3,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8vi",
+    "b": "IFBv8vb",
+    "frac": 0.023,
+    "vol_cm3": 819.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8vi",
+    "b": "IFBv8sb",
+    "frac": 0.023,
+    "vol_cm3": 821.9,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8sh",
+    "b": "IF1v8cl",
+    "frac": 0.023,
+    "vol_cm3": 1692.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8cb",
+    "b": "ID1v8in",
+    "frac": 0.023,
+    "vol_cm3": 10470.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "IFBv8cb",
+    "frac": 0.023,
+    "vol_cm3": 2440.0,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8sh",
+    "b": "IF1v8yk",
+    "frac": 0.023,
+    "vol_cm3": 3460.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8cl",
+    "b": "IF2v8yk",
+    "frac": 0.023,
+    "vol_cm3": 16008.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8in",
+    "b": "IF1v8yk",
+    "frac": 0.023,
+    "vol_cm3": 4972.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8in",
+    "b": "IFBv8cl",
+    "frac": 0.023,
+    "vol_cm3": 2621.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8cl",
+    "b": "IFBv8in",
+    "frac": 0.023,
+    "vol_cm3": 1234.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8yk",
+    "b": "IF2v8sh",
+    "frac": 0.023,
+    "vol_cm3": 3468.3,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF2v8vi",
+    "b": "IFBv8vf",
+    "frac": 0.023,
+    "vol_cm3": 819.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF2v8in",
+    "b": "IFBv8cl",
+    "frac": 0.023,
+    "vol_cm3": 2621.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF2v8cb",
+    "b": "IFAv8yk",
+    "frac": 0.023,
+    "vol_cm3": 6387.3,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "F2av8in",
+    "frac": 0.02,
+    "vol_cm3": 7513.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IB2v8sh",
+    "frac": 0.02,
+    "vol_cm3": 5370.7,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IF1v8cb",
+    "frac": 0.02,
+    "vol_cm3": 1305.1,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "DET_LAT",
+    "b": "IF2v8in",
+    "frac": 0.02,
+    "vol_cm3": 8428.7,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IB2v8in",
+    "frac": 0.02,
+    "vol_cm3": 5669.6,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IFAv8vf",
+    "frac": 0.02,
+    "vol_cm3": 276.9,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "LW",
+    "b": "IFBv8sf",
+    "frac": 0.02,
+    "vol_cm3": 353.0,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "F2av8cb",
+    "frac": 0.02,
+    "vol_cm3": 4490.5,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IB2v8yk",
+    "frac": 0.02,
+    "vol_cm3": 11826.6,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RW",
+    "b": "IFBv8sb",
+    "frac": 0.02,
+    "vol_cm3": 353.0,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "RBb",
+    "b": "ID1v8in",
+    "frac": 0.02,
+    "vol_cm3": 5895.4,
+    "category": "v8-vs-other"
+  },
+  {
+    "a": "D1av8yk",
+    "b": "IB1v8cl",
+    "frac": 0.02,
+    "vol_cm3": 19865.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "D1av8yk",
+    "b": "IFBv8yk",
+    "frac": 0.02,
+    "vol_cm3": 4990.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "F2av8cb",
+    "b": "IF2v8in",
+    "frac": 0.02,
+    "vol_cm3": 8428.7,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8vi",
+    "b": "IFAv8cb",
+    "frac": 0.02,
+    "vol_cm3": 2009.8,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB1v8cb",
+    "b": "IB2v8cb",
+    "frac": 0.02,
+    "vol_cm3": 13111.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IB2v8cb",
+    "b": "IF2v8cl",
+    "frac": 0.02,
+    "vol_cm3": 10505.6,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8vi",
+    "b": "IFAv8vf",
+    "frac": 0.02,
+    "vol_cm3": 553.1,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8sh",
+    "b": "IF2v8in",
+    "frac": 0.02,
+    "vol_cm3": 5939.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "ID1v8in",
+    "b": "IF2v8cb",
+    "frac": 0.02,
+    "vol_cm3": 9114.2,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8vi",
+    "b": "IFBv8vf",
+    "frac": 0.02,
+    "vol_cm3": 164.5,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF1v8cl",
+    "b": "IFAv8cb",
+    "frac": 0.02,
+    "vol_cm3": 1450.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IF2v8sh",
+    "b": "IFBv8cb",
+    "frac": 0.02,
+    "vol_cm3": 2091.4,
+    "category": "v8-vs-v8"
+  },
+  {
+    "a": "IFAv8vi",
+    "b": "IFBv8vf",
+    "frac": 0.02,
+    "vol_cm3": 385.5,
+    "category": "v8-vs-v8"
+  }
+]
